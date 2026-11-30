@@ -74,7 +74,7 @@ ecommerce-etl-pipeline/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/agabekrakhimov/ecommerce-etl-pipeline.git
+git clone https://github.com/boskotomicevic/Ecommerce-ETL-Pipeline
 cd ecommerce-etl-pipeline
 ```
 
